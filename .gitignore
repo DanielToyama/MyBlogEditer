@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.auth-secret
+.github-config.json
+.test/
+*.zip
+*.log
+*.bak
+.DS_Store
+Thumbs.db

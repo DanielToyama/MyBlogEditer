@@ -1,0 +1,40 @@
+{
+  "name": "blog-editor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daniel 兔兔博客写作编辑器：写文章 / 传图片 / 格式转 Markdown / 简易 Git 面板",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "init": "node scripts/init-config.mjs",
+    "launch": "node scripts/launch.mjs",
+    "server": "node server/index.mjs",
+    "client": "vite",
+    "dev": "concurrently -k -n server,web \"npm:server\" \"npm:client\"",
+    "build": "vite build",
+    "start": "node server/index.mjs"
+  },
+  "dependencies": {
+    "codemirror": "^6.0.1",
+    "dompurify": "^3.2.4",
+    "express": "^4.21.2",
+    "gray-matter": "^4.0.3",
+    "mammoth": "^1.9.0",
+    "marked": "^15.0.7",
+    "multer": "^2.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "simple-git": "^3.27.0",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "devDependencies": {
+    "@codemirror/lang-markdown": "^6.3.1",
+    "@codemirror/language-data": "^6.5.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.3.5"
+  }
+}
